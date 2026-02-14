@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidance - My App</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="guidance.css">
+</head>
+<body>
+
+<div class="sidebar" id="sidebar">
+    <h2>My App</h2>
+    <a href="menu.html"><i class="fa-solid fa-home"></i> <span>Home</span></a>
+    <a href="notes.html"><i class="fa-solid fa-book"></i> <span>Notes</span></a>
+    <a href="guidance.html" class="active"><i class="fa-solid fa-compass"></i> <span>Guidance</span></a>
+    <a href="news.html"><i class="fa-solid fa-newspaper"></i> <span>News</span></a>
+    <a href="profile.html"><i class="fa-solid fa-user-circle"></i> <span>Profile</span></a>
+</div>
+
+<div class="main-wrapper">
+    <div class="top-header">
+        <button class="menu-btn" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+        <div class="page-title">Mentorship & Guidance</div>
+        <a href="profile.html" class="profile-nav-trigger">
+            <span id="navStudentId">Loading...</span>
+            <i class="fa-solid fa-circle-user"></i>
+        </a>
+    </div>
+
+    <div class="main-content">
+        <div class="page-bg-container"></div>
+        
+        <div class="guidance-container">
+            <div class="search-wrapper">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="mentorSearch" placeholder="Search mentors..." onkeyup="searchMentors()">
+                </div>
+            </div>
+
+            <div class="mentor-section">
+                <h2 class="section-title">Faculty Mentors</h2>
+                <div class="mentor-grid">
+                    <div class="mentor-card">
+                        <div class="mentor-avatar blue"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Dr. Robert Smith</h3>
+                        <p>Mathematics Expert</p>
+                        <button class="mentor-btn">Request Guidance</button>
+                    </div>
+                    <div class="mentor-card">
+                        <div class="mentor-avatar blue"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Prof. Alice Wong</h3>
+                        <p>Programming & AI</p>
+                        <button class="mentor-btn">Request Guidance</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mentor-section">
+                <h2 class="section-title">Senior Student Guides</h2>
+                <div class="mentor-grid">
+                    <div class="mentor-card">
+                        <div class="mentor-avatar orange"><i class="fa-solid fa-user-graduate"></i></div>
+                        <h3>John Doe</h3>
+                        <p>Final Year - Web Dev</p>
+                        <button class="mentor-btn">Message</button>
+                    </div>
+                    <div class="mentor-card">
+                        <div class="mentor-avatar orange"><i class="fa-solid fa-user-graduate"></i></div>
+                        <h3>Jane Miller</h3>
+                        <p>3rd Year - Data Science</p>
+                        <button class="mentor-btn">Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="guidance.js"></script>
+</body>
+</html>

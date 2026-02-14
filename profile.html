@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - My App</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+<div class="sidebar" id="sidebar">
+    <h2>My App</h2>
+    <a href="menu.html"><i class="fa-solid fa-home"></i> <span>Home</span></a>
+    <a href="notes.html"><i class="fa-solid fa-book"></i> <span>Notes</span></a>
+    <a href="guidance.html"><i class="fa-solid fa-compass"></i> <span>Guidance</span></a>
+    <a href="news.html"><i class="fa-solid fa-newspaper"></i> <span>News</span></a>
+    <a href="profile.html" class="active"><i class="fa-solid fa-user-circle"></i> <span>Profile</span></a>
+</div>
+<div class="main-wrapper">
+    <div class="top-header">
+        <button class="menu-btn" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+        <div class="page-title">Profile Dashboard</div>
+    </div>
+    <div class="main-content centered-layout">
+        <div class="page-bg-container"></div>
+        <div class="profile-card">
+            <i class="fa-solid fa-user-circle" style="font-size: 100px; margin-bottom: 20px;"></i>
+            <h2 id="userName">Loading Name...</h2>
+            <p id="userEmail" style="opacity: 0.7; margin-bottom: 30px;">...</p>
+            
+            <div class="info-row"><span>Student ID</span><strong id="displayId">...</strong></div>
+            <div class="info-row"><span>College</span><strong id="displayCollege">...</strong></div>
+            <div class="info-row"><span>Phone Number</span><strong id="displayPhone">...</strong></div>
+            
+            <button id="logoutBtn" style="margin-top: 40px; padding: 15px 40px; border-radius: 12px; border: none; background: #ff4d4d; color: white; font-weight: bold; cursor: pointer;">Sign Out</button>
+        </div>
+    </div>
+</div>
+<script type="module" src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Dashboard</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+<div class="sidebar" id="sidebar">
+    <h2>My App</h2>
+    <a href="menu.html" class="active"><i class="fa-solid fa-home"></i> <span>Home</span></a>
+    <a href="notes.html"><i class="fa-solid fa-book"></i> <span>Notes</span></a>
+    <a href="guidance.html"><i class="fa-solid fa-compass"></i> <span>Guidance</span></a>
+    <a href="news.html"><i class="fa-solid fa-newspaper"></i> <span>News</span></a>
+    <a href="profile.html"><i class="fa-solid fa-user-circle"></i> <span>Profile</span></a>
+</div>
+<div class="main-wrapper">
+    <div class="top-header">
+        <button class="menu-btn" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+        <div class="page-title">Home Dashboard</div>
+        <a href="profile.html" class="profile-nav-trigger">
+            <span id="navStudentId">Loading...</span>
+            <i class="fa-solid fa-circle-user"></i>
+        </a>
+    </div>
+    <div class="main-content centered-layout">
+        <div class="page-bg-container"></div>
+        <div class="welcome-box">
+            <h1 id="welcomeText">Welcome</h1>
+            <p id="subText">Authenticating session...</p>
+        </div>
+    </div>
+</div>
+<script type="module" src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Indus Classroom</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+<div class="login-wrapper">
+    <div class="glass-card">
+        <div class="login-header">
+            <i class="fa-solid fa-circle-user"></i>
+            <h2>Welcome Back</h2>
+            <p>Access your academic dashboard</p>
+        </div>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" placeholder="name@example.com" required autocomplete="email">
+            </div>
+            <div class="input-group">
+                <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                <input type="password" id="password" placeholder="••••••••" required autocomplete="current-password">
+            </div>
+            <p id="statusMsg"></p>
+            <button type="submit" id="loginBtn">Login to Dashboard</button>
+            <p class="signup-link">New here? <a href="signup.html">Create an account</a></p>
+        </form>
+    </div>
+</div>
+<script type="module" src="index.js"></script>
+</body>
+</html>
